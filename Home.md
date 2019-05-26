@@ -1,0 +1,2 @@
+## Welcome to the Crypt wiki!
+The indent of this wiki is to provide a documentation for the source code uploaded into this repo. Furthermore it should serve as a roadmap and provide details for interested people.
